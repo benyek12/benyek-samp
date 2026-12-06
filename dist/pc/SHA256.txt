@@ -1,3 +1,3 @@
-d27afae6bd4cdbb4eb00bdd6b12fa2551e771e50288ddeaa43d9cff8de4d0c34  SAMP-CLRP-PC-Setup-0.5.1.exe
-ba8b42e4f3a25476af01ee3058b0a33aa1692f7eced9ec0f7f85e1300711d9c6  SAMP-CLRP-Linux-0.5.1.AppImage
-bfb42f93a01e4391dd9c9ee70507959eb19e5c2937eb346c96ef21a0a5ed2c7d  samp-clrp_0.5.1_amd64.deb
+cbab87bda3625b347595810786f0e4820f0b07a41f8fa66b8ef03f5a03e2be32  SAMP-CLRP-PC-Setup-0.5.2.exe
+a7a14ef0fa0b91c08394713a704fd854c50af10dc5e9271a5b5ec1a5fd7031ce  SAMP-CLRP-Linux-0.5.2.AppImage
+c57b3b28d82231344ba0c286c3642df6ba5b2573e5cea62e3ef14722f29cbc87  samp-clrp_0.5.2_amd64.deb
